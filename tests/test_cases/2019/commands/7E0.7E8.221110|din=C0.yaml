@@ -4,5 +4,8 @@ test_cases:
     MURANO_EVAP_PURGE_DUTY: 0
   response: '7E80462111000'
 - expected_values:
+    MURANO_EVAP_PURGE_DUTY: 3.5
+  response: '7E80462111007'
+- expected_values:
     MURANO_EVAP_PURGE_DUTY: 93
   response: 7E804621110BA

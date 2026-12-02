@@ -4,5 +4,5 @@ test_cases:
     FLI: 19.21569
   response: 7E803412F31
 - expected_values:
-    FLI: 74.90196
-  response: 7E803412FBF
+    FLI: 87.05882
+  response: 7E803412FDE

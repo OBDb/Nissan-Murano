@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     MURANO_TRANS_ATF: 9984
   response: '7E906610300002700'
+- expected_values:
+    MURANO_TRANS_ATF: 10526
+  response: 7E90661030000291E

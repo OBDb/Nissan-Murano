@@ -1,8 +1,8 @@
 command_id: 7E1.7E9.22110F|din=C0,dout=81
 test_cases:
 - expected_values:
-    MURANO_TCM_PRI_P_TGT: 525
-  response: 7E90462110F15
+    MURANO_TCM_PRI_P_TGT: 400
+  response: 7E90462110F10
 - expected_values:
     MURANO_TCM_PRI_P_TGT: 2950
   response: 7E90462110F76
