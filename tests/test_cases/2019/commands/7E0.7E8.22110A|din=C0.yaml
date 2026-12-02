@@ -16,5 +16,8 @@ test_cases:
     MURANO_IGN_TIM_ADVANCE: 11
   response: 7E80462110A63
 - expected_values:
+    MURANO_IGN_TIM_ADVANCE: 9
+  response: 7E80462110A65
+- expected_values:
     MURANO_IGN_TIM_ADVANCE: 3
   response: 7E80462110A6B
