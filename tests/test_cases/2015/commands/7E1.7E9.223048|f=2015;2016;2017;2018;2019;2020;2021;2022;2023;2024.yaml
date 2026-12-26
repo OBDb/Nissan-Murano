@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2015–2024 Murano CVT.
+command_id: 7E1.7E9.223048|f=2015;2016;2017;2018;2019;2020;2021;2022;2023;2024
+test_cases:
+- expected_values:
+    MURANO_SG_CVT_T: -40.0
+  response: '7E90462304800'
+- expected_values:
+    MURANO_SG_CVT_T: 56.0
+  response: '7E90462304860'

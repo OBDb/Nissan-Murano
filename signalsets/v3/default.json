@@ -627,6 +627,10 @@
 { "hdr": "7E1", "rax": "7E9", "din": "C0", "dout": "81", "cmd": {"22": "1223"}, "freq": 1, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "MURANO_TCM_SEL_SOL_MON", "path": "Transmission", "fmt": { "len": 8, "max": 0.255, "div": 1000, "unit": "amps" }, "name": "Select solenoid monitor current"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "3048"}, "freq": 30, "filter": { "years": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024] },
+  "signals": [
+    {"id": "MURANO_SG_CVT_T", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "CVT temperature", "description": "Experimental for the 2015–2024 Murano CVT."}
   ]}
 ]
 }
